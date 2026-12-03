@@ -141,6 +141,11 @@ any time). Halloween keeps October; the fall look is the rest of the year.
   shorts or a T-shirt gets trousers and long sleeves (the forearm pixel over
   each hand becomes the shirt's own sleeve; colour only, so every frame keeps
   its columns).
+- **Christmas pyjamas** through December: hers pink and white stripes, his
+  navy with plaid trousers and slippers (`*_pj_*` sprites, recoloured from
+  their own so the walks keep their columns). The masthead shows them in
+  them, and so does the world at home - her apartment and his house.
+  Outdoors and in town she keeps her coat.
 - The photo viewer and the game's controls wear the night blue too.
 - Thanksgiving dinner stays on his table for November whatever the season, and
   the table says it is laid for it. "happy thanksgiving." still shows in the
