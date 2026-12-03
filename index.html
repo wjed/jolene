@@ -291,13 +291,13 @@ try {
 
 // ── COUNTDOWN ─────────────────────────────────────────────────────
 
-var NEXT_VISIT = new Date('2026-11-20T23:00:00Z'); // Nov 20, 6pm EST (UTC-5, after the clocks went back)
+var NEXT_VISIT = new Date('2026-12-11T22:00:00Z'); // Dec 11, 5pm EST (UTC-5)
 // How long a visit lasts, in calendar days counting the one it starts on: 3 is
 // Friday, Saturday and Sunday. Until NEXT_VISIT the tile counts down; from then
 // until midnight at the end of the last day it says it's here; after that it
 // stops saying so and waits for the next date.
 var NEXT_VISIT_DAYS = 3;
-var NEXT_VISIT_LABEL = 'November 20, 2026 · 6pm';
+var NEXT_VISIT_LABEL = 'December 11, 2026 · 5pm';
 function getCountdownParts() {
   var diff = NEXT_VISIT - Date.now();
   if (diff <= 0) return null;
@@ -429,7 +429,7 @@ var QA = {
   },
   notes: {
     question: "What has Will written to Jolene?",
-    answer: "Notes Will wrote to Jolene:\n\n**1/21/2026**\n*\"love ya! keeping this so i can write notes here\"*\n\n**1/28/2026**\n*\"you looked gorgeous on the phone, i am so lucky to have u\"*\n\n**2/3/2026**\n*\"so proud of u; so unbelivably smart\"*\n\n**2/6/2026**\n*\"thank u for being with me at my best and my worst. always grateful for u\"*\n\n**2/15/2026**\n*\"valentines day was amazing with you my love\"*\n\n**2/20/2026**\n*\"i love you so much, gonna miss u for this next month\"*\n\n**3/11/2026**\n*\"i miss you so much been working on this for the past few days but happy u can finally see it\"*\n\n**4/4/2026**\n*\"brought the website back up, love you so much :)\"*\n\n**5/31/2026**\n*\"thinking of you while you're gone, excited to see the movies with you :)\"*\n\n**8/23/2026**\n*\"love u wanted to update the site\"*\n\n**9/5/2026**\n*\"love you. did a little bit of a redo for the fall, and wanted to switch out of the chatbot vibe. just because why not?\"*\n\n**11/10/2026**\n*\"i love you. did a thanksgiving theme, see u soon\"*\n\n**11/18/2026**\n*\"i love you, did a winter theme\"*",
+    answer: "Notes Will wrote to Jolene:\n\n**1/21/2026**\n*\"love ya! keeping this so i can write notes here\"*\n\n**1/28/2026**\n*\"you looked gorgeous on the phone, i am so lucky to have u\"*\n\n**2/3/2026**\n*\"so proud of u; so unbelivably smart\"*\n\n**2/6/2026**\n*\"thank u for being with me at my best and my worst. always grateful for u\"*\n\n**2/15/2026**\n*\"valentines day was amazing with you my love\"*\n\n**2/20/2026**\n*\"i love you so much, gonna miss u for this next month\"*\n\n**3/11/2026**\n*\"i miss you so much been working on this for the past few days but happy u can finally see it\"*\n\n**4/4/2026**\n*\"brought the website back up, love you so much :)\"*\n\n**5/31/2026**\n*\"thinking of you while you're gone, excited to see the movies with you :)\"*\n\n**8/23/2026**\n*\"love u wanted to update the site\"*\n\n**9/5/2026**\n*\"love you. did a little bit of a redo for the fall, and wanted to switch out of the chatbot vibe. just because why not?\"*\n\n**11/10/2026**\n*\"i love you. did a thanksgiving theme, see u soon\"*\n\n**11/18/2026**\n*\"i love you, did a winter theme\"*\n\n**12/3/2026**\n*\"i love you, updated the website for the new countdown and stuff\"*",
     suggestions: []
   },
   distance: {
@@ -439,7 +439,7 @@ var QA = {
   },
   future: {
     question: "What's next for Will and Jolene?",
-    answer: "Will keeps working, Jolene keeps at school. Mostly what's ahead is a list of when they get to see each other.\n\n**November 20** - the next visit.\n**November 26** - Thanksgiving.\n**December** - winter break, so a longer one.\n**January 17** - one year.\n**February** - Valentine's day.\n**March** - once.\n**April** - once.\n**May 2027** - the school year ends and she's back for the summer.",
+    answer: "Will keeps working, Jolene keeps at school. Mostly what's ahead is a list of when they get to see each other.\n\n**December 11** - the next visit: the Scale AI end-of-year party, and she is coming. The theme is red carpet.\n**Later in December** - winter break, so a longer one.\n**January 17** - one year.\n**February** - Valentine's day.\n**March** - once.\n**April** - once.\n**May 2027** - the school year ends and she's back for the summer.",
     suggestions: []
   },
   graduate_jolene: {
